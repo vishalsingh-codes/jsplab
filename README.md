@@ -23,14 +23,13 @@ The Student Management System is a web-based application developed using Java Se
 
 ## Prerequisites
 Before running this project, install:
-* Tools:JDK 21, Apache Tomcat 11,MySQl Connector/j, VS code & Web beowser(Chromo,edge,etc.)
+* Tools:JDK 21, Apache Tomcat 11,MySQl Connector/j, VS code & Web browser(Chromo,edge,etc.)
 * Database: MySQL 8.0+
 
 ## Installation & Setup
-1.## Installation & Setup
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/vishalsingh-codes/jsplab.git](https://github.com/vishalsingh-codes/jsplab.git)
+   git clone https://github.com/vishalsingh-codes/jsplab.git
    cd jsplab
 2. **Configure the database / environment:**
    * Create a database named `college` and the `students` table (or import `schema.sql`):
